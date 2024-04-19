@@ -11,7 +11,12 @@
 5. Выберите аккаунт, на гугл-диске которого хотите сохранить полученные результаты
 <img width="586" alt="image" src="https://github.com/alinarsln/diploma/assets/33757343/900f10eb-c058-430a-b54b-8e752c075bd2">
 
-6. 
+
+6. Если все успешно выполнено, то под ячейкой будет написано:Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+7.Запустите остальные ячейки
+8. Код будет считаться примерно 6-7 часов
+9. Спустя время проверьте ваш гугл-диск, результаты будут в папке diploma
+
 
 
 
