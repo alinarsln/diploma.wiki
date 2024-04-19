@@ -1,7 +1,7 @@
 # Инструкция для повтора результатов
-1. Перейти по ссылке: https://colab.research.google.com/drive/1Zfx3jRMdH9t5eMmSdu1jXdk4xtMvnJgZ#scrollTo=erARsPDtgzQp
-2. Запустить все ячейки используя Shift+Enter
-3. При первом запуске будет запрос, надо нажать выполнить
+**1. Перейти по ссылке: https://colab.research.google.com/drive/1Zfx3jRMdH9t5eMmSdu1jXdk4xtMvnJgZ#scrollTo=erARsPDtgzQp**
+**2. Запустить все ячейки используя Shift+Enter**
+**3. При первом запуске будет запрос, надо нажать выполнить**
 <img width="623" alt="image" src="https://github.com/alinarsln/diploma/assets/33757343/4b3e6704-b50a-4756-935b-c0ec019563bb">
 
 
